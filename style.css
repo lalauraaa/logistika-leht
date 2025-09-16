@@ -1,4 +1,4 @@
-* { box sizing: border-box; }
+* { box-sizing: border-box; }
 html, body {
    margin: 0;/* eemaldab vaikimisi välisvahe (ümber elemendi) */
    padding: 0;/* eemaldab vaikimisi sisemise vahe (elemendi sees) */
